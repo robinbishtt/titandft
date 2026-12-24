@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# SCF / benchmark caches and local outputs
+cache_*/
+runs/
+*.npz
+*.log
+*.zip
+*.tmp
+gate_ref.json
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Internal scratch reports and failed checkpoints
+*swarm*
+*TITAN-Norms*

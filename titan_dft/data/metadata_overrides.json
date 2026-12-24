@@ -1,0 +1,10 @@
+{
+  "_provenance": "Ground-state spin multiplicities of the isolated atoms/diatomics and their anions (standard spectroscopic assignments: C 3P/C- 4S, O 3P/O- 2P, S 3P/S- 2P, Si 3P/Si- 4S, O2 3Sg-/O2- 2Pg, S2 3Sg-/S2- 2Pg, PH 3S-/PH- 2P). Applied only to ACCDB EA13 xyz files that lack a 'charge multiplicity' comment line; every entry is parity-checked against the electron count at load time.",
+  "C-EA13": [0, 3], "C--EA13": [-1, 4],
+  "S-EA13": [0, 3], "S--EA13": [-1, 2],
+  "O-EA13": [0, 3], "O--EA13": [-1, 2],
+  "O2-EA13": [0, 3], "O2--EA13": [-1, 2],
+  "PH-EA13": [0, 3], "PH--EA13": [-1, 2],
+  "S2-EA13": [0, 3], "S2--EA13": [-1, 2],
+  "Si-EA13": [0, 3], "Si--EA13": [-1, 4]
+}
